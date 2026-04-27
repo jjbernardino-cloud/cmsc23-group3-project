@@ -1,0 +1,35 @@
+# Misc
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Android / iOS Firebase (IMPORTANT)
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+
+# iOS
+Pods/
+**/Podfile.lock
+
+# Obfuscation / symbols
+*.symbols
+*.map.json
+
+# Windows
+Thumbs.db
+ehthumbs.db
